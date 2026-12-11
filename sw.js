@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bmi-pwa-cache-v2';
+const CACHE_NAME = 'bmi-pwa-cache-v3';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
